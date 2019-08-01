@@ -1,0 +1,4 @@
+# Welcome to the greeter wiki!
+
+This repository has been created just for the learning purpose.
+
